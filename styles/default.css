@@ -40,6 +40,9 @@ h1 {
 h1 span {
   font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
   margin-left: 0.15em;
+  /* The emoji faces left, so mirror it to face right */
+  display: inline-block;
+  transform: scaleX(-1);
 }
 
 ul {
