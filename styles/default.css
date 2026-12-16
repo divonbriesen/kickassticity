@@ -1,0 +1,67 @@
+:root {
+  --paper: #fbf7ee;
+  --ink: #23201b;
+  --accent: #9a3b12;
+  --card: #ffffff;
+  --line: #e4dac6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #171512;
+    --ink: #f0eadd;
+    --accent: #f29b6c;
+    --card: #221f1a;
+    --line: #3a352c;
+  }
+}
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 1.5rem 1rem 3rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.1rem/1.6 system-ui, sans-serif;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  color: var(--accent);
+  font-size: clamp(2.2rem, 9vw, 3.6rem);
+  text-align: center;
+}
+
+h1 span {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  margin-left: 0.15em;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 0.35rem solid var(--accent);
+  border-radius: 0.5rem;
+  margin-bottom: 0.6rem;
+  padding: 0.7rem 0.9rem;
+}
+
+li strong {
+  display: block;
+  color: var(--accent);
+}
+
+footer {
+  text-align: center;
+  font-style: italic;
+}
